@@ -8,6 +8,7 @@ const LINKS: Array<[href: string, label: string]> = [
   ['/calendar', '日历'],
   ['/alerts', '报警'],
   ['/wallet', '钱包'],
+  ['/watchlist', '观察表'],
   ['/trash', '群聊淘金'],
   ['/settings', '设置'],
 ];
